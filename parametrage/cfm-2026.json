@@ -1,0 +1,18 @@
+{
+  "id": "cfm-2026",
+  "nom": "Championnat de France de la Montagne 2026",
+  "epreuves": [
+    {"n": 1, "nom": "Course de Côte de Bagnols-Sabran", "court": "Bagnols-Sabran"},
+    {"n": 2, "nom": "Course de Côte de Saint-Jean-du-Gard / Col Saint-Pierre", "court": "St-Jean-du-Gard"},
+    {"n": 3, "nom": "54ème Course de Côte d'Abreschviller St Quirin", "court": "Abreschviller"},
+    {"n": 4, "nom": "42ème Course de Côte Hébécrevon / Agneaux", "court": "Hébécrevon"},
+    {"n": 5, "nom": "Course de Côte de la Pommeraye", "court": "La Pommeraye"},
+    {"n": 6, "nom": "Course de Côte de Saint-Gouëno", "court": "Saint-Gouéno"},
+    {"n": 7, "nom": "64ème Course de Côte de Marchampt en Beaujolais", "court": "Marchampt"},
+    {"n": 8, "nom": "Course de Côte de Vuillafans Echevannes", "court": "Vuillafans"},
+    {"n": 9, "nom": "56ème Course de Côte de Dunières Auvergne", "court": "Dunières"},
+    {"n": 10, "nom": "Course de Côte du Mont-Dore Chambon-sur-Lac", "court": "Mont-Dore"},
+    {"n": 11, "nom": "70ème Course de Côte de Turckheim 3 Épis", "court": "Turckheim"},
+    {"n": 12, "nom": "100ème Course de Côte de Limonest Mont-Verdun", "court": "Limonest"}
+  ]
+}
