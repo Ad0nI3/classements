@@ -1,8 +1,8 @@
-﻿#rallyes;1=66ème Rallye Le Touquet Pas-de-Calais;2=78ème Rallye Rhône-Charbonnière;3=61ème Rallye Antibes Côte d'Azur 2026;4=41ème Rallye Vosges Grand Est;5=78ème Rallye Mont-Blanc - Morzine;6=29ème Rallye Coeur de France;7=Critérium des Cévennes
-licence;nom;asso;1;2;3;4;5;6;7;total
-244328;CHL SPORT AUTO;05;49;51;58;46;49;58;43;354
-163018;PH-SPORT BY MINERVA OIL;03;16;20;27;30;8;18;50;169
-358870;TRAJECTUS MOTORSPORT;07;30;28;8;28;30;21;23;168
-359804;V.I.P - ENJOLRAS RACE;07;6;24;;32;22;32;27;143
-316054;PH-SPORT MINERVA DEC87;03;13;10;;;;27;24;74
-261117;SARRAZIN WORLD RALLY TEAM;08;15;2;;;;20;6;43
+﻿#rallyes;1=66ème Rallye Le Touquet Pas-de-Calais;2=78ème Rallye Rhône-Charbonnière;3=61ème Rallye Antibes Côte d'Azur 2026;4=41ème Rallye Vosges Grand Est;5=78ème Rallye Mont-Blanc - Morzine;6=29ème Rallye Coeur de France;7=Critérium des Cévennes;8=72ème Rallye du Var
+licence;nom;asso;1;2;3;4;5;6;7;8;total
+244328;CHL SPORT AUTO;05;49;51;58;46;49;58;43;28;382
+358870;TRAJECTUS MOTORSPORT;07;30;28;8;28;30;21;23;30;198
+163018;PH SPORT BY MINERVA OIL;03;16;20;27;30;8;18;50;10;179
+359804;V.I.P - ENJOLRAS RACE;07;6;24;;32;22;32;27;25;168
+316054;PH SPORT MINERVA DEC87;03;13;10;;;;27;24;2;76
+261117;SARRAZIN WORLD RALLY TEAM;08;15;2;;;;20;6;8;51
